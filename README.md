@@ -6,6 +6,16 @@
 
 This Project focuses on Making ARM-Based Devices Boot Operating Systems like Windows or Linux using Custom UEFI Firmware.
 
+## UniXNU pudding port
+
+This fork contains the HakiOS Xiaomi 17 (`pudding`) UEFI port adapted to
+UniXNU. The platform package is `Platforms/Xiaomi/puddingPkg/`; its DSC/FDF
+embeds `UniXNU`, `UniXNUDxe`, `UniXNURamDiskDxe` and `DarwinBoot` alongside the
+Qualcomm drivers and exposes the standard DiskIo/Partition/FAT stack. Build it
+from the UniXNU checkout with
+`./unixnu build firmware -D ../UniXNU-pudding --uefi ../uefi-pudding --target DEBUG`.
+See `Platforms/Xiaomi/puddingPkg/PORTING.md` for geometry, inputs and provenance.
+
 ## Resources
 
 - [Status](Status.md)

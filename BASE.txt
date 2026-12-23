@@ -1,0 +1,11 @@
+HakiOS Xiaomi 17 (pudding) UEFI source
+  project: /home/zhenhui/ios-hyper/uefi (puddingPkg, patches, build.sh)
+  base Mu-Silicium: 7a2ada19841a129f86fb791c0b9a710436c849a4
+  HakiOS Mu-Silicium commits: 03e53f5f, 5d84d8c1
+  Binaries source: HakiOS Device-Binaries commit aef0604 (pudding/ extracted from device)
+  Device tree: live Xiaomi 17 /sys/firmware/fdt, copied to Resources/DTBs/pudding.dtb
+
+UniXNU integration
+  shared modules: UniXNUPkg (UniXNU, UniXNUDxe, UniXNURamDiskDxe), DarwinBoot
+  build driver: UniXNU scripts/unixnu/firmware.py (Resources/Configs/pudding.toml)
+  external EDK II: UniXNU feeds.toml edk2 (mu_basecore cfb93724a06ff86ff5ba971413368a7809ee42a5)
