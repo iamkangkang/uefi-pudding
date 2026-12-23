@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PanelName>xiaomivhm</PanelName>
+<PanelDescription>XiaoMi VHM video mode panel with DSC(1220x2656 30bpp)</PanelDescription>
+<Group id="Active Timing">
+<HorizontalActive>1220</HorizontalActive>
+<HorizontalFrontPorch>32</HorizontalFrontPorch>
+<HorizontalBackPorch>60</HorizontalBackPorch>
+<HorizontalSyncPulse>16</HorizontalSyncPulse>
+<HorizontalSyncSkew>0</HorizontalSyncSkew>
+<HorizontalLeftBorder>0</HorizontalLeftBorder>
+<HorizontalRightBorder>0</HorizontalRightBorder>
+<VerticalActive>2656</VerticalActive>
+<VerticalFrontPorch>116</VerticalFrontPorch>
+<VerticalBackPorch>34</VerticalBackPorch>
+<VerticalSyncPulse>2</VerticalSyncPulse>
+<VerticalSyncSkew>0</VerticalSyncSkew>
+<VerticalTopBorder>0</VerticalTopBorder>
+<VerticalBottomBorder>0</VerticalBottomBorder>
+<InvertDataPolarity>False</InvertDataPolarity>
+<InvertVsyncPolairty>False</InvertVsyncPolairty>
+<InvertHsyncPolarity>False</InvertHsyncPolarity>
+<BorderColor>0x0</BorderColor>
+</Group>
+<Group id="Display Interface">
+ <InterfaceType>8</InterfaceType>
+ <InterfaceColorFormat>27</InterfaceColorFormat>
+</Group>
+<Group id="DSI Interface">
+ <DSISprPackType>1</DSISprPackType>
+ <DSIDSCChromaFormat>1</DSIDSCChromaFormat>
+ <DSIChannelId>1</DSIChannelId>
+ <DSIVirtualId>0</DSIVirtualId>
+ <DSIColorFormat>42</DSIColorFormat>
+ <DSITrafficMode>1</DSITrafficMode>
+ <DSILanes>4</DSILanes>
+ <DSICmdSwapInterface>False</DSICmdSwapInterface>
+ <DSITECheckEnable>True</DSITECheckEnable>
+ <DSITEUsingDedicatedTEPin>True</DSITEUsingDedicatedTEPin>
+ <DSITEvSyncStartPos>2656</DSITEvSyncStartPos>
+ <DSITEvSyncInitVal>2656</DSITEvSyncInitVal>
+ <DSIBitClockFrequency>1512300000</DSIBitClockFrequency>
+ <DSIDSCEnable>True</DSIDSCEnable>
+ <DSIDSCMajor>1</DSIDSCMajor>
+ <DSIDSCMinor>2</DSIDSCMinor>
+ <DSIDSCScr>0</DSIDSCScr>
+ <DSIDSCProfileID>0xB</DSIDSCProfileID>
+ <DSIDSCSliceWidth>610</DSIDSCSliceWidth>
+ <DSIDSCSliceHeight>16</DSIDSCSliceHeight>
+ <DSIDSCSlicePerPacket>2</DSIDSCSlicePerPacket>
+ <DSIHsaHseAfterVsVe>False</DSIHsaHseAfterVsVe>
+ <DSILowPowerModeInHFP>False</DSILowPowerModeInHFP>
+ <DSILowPowerModeInHBP>False</DSILowPowerModeInHBP>
+ <DSILowPowerModeInHSA>False</DSILowPowerModeInHSA>
+ <DSILowPowerModeInBLLPEOF>True</DSILowPowerModeInBLLPEOF>
+ <DSILowPowerModeInBLLP>True</DSILowPowerModeInBLLP>
+ <DSIRefreshRate>0x780000</DSIRefreshRate>
+ <DSIDynamicRefreshRates>0x778000 0x780000 0x788000</DSIDynamicRefreshRates>
+  <EsyncEnable>True</EsyncEnable>
+  <Avrstepfps>120</Avrstepfps>
+  <EsyncEmsyncFps>120</EsyncEmsyncFps>
+  <EsyncHsyncPulseWidth>600</EsyncHsyncPulseWidth>
+  <EsyncEmsyncPulseWidth>300</EsyncEmsyncPulseWidth>
+  <DSITimingCLKZeroOverride>True</DSITimingCLKZeroOverride>
+  <DSITimingCLKZeroValue>0x34</DSITimingCLKZeroValue>
+  <DSITimingCLKPrepareOverride>True</DSITimingCLKPrepareOverride>
+  <DSITimingCLKPrepareValue>0xD</DSITimingCLKPrepareValue>
+  <DSITimingCLKTrailOverride>True</DSITimingCLKTrailOverride>
+  <DSITimingCLKTrailValue>0xD</DSITimingCLKTrailValue>
+  <DSITimingHSExitOverride>True</DSITimingHSExitOverride>
+  <DSITimingHSExitValue>0x1E</DSITimingHSExitValue>
+  <DSITimingHSZeroOverride>True</DSITimingHSZeroOverride>
+  <DSITimingHSZeroValue>0x1B</DSITimingHSZeroValue>
+  <DSITimingHSPrepareOverride>True</DSITimingHSPrepareOverride>
+  <DSITimingHSPrepareValue>0xD</DSITimingHSPrepareValue>
+  <DSITimingHSTrailOverride>True</DSITimingHSTrailOverride>
+  <DSITimingHSTrailValue>0xD</DSITimingHSTrailValue>
+  <DSITimingHSRequestOverride>True</DSITimingHSRequestOverride>
+  <DSITimingHSRequestValue>0xC</DSITimingHSRequestValue>
+  <DSITimingCLKPreOverride>True</DSITimingCLKPreOverride>
+  <DSITimingCLKPreValue>0x29</DSITimingCLKPreValue>
+  <DSITimingCLKPostOverride>True</DSITimingCLKPostOverride>
+  <DSITimingCLKPostValue>0x12</DSITimingCLKPostValue>
+ <DSILP11AtInit>True</DSILP11AtInit>
+ <DSIControllerMapping>
+  00
+ </DSIControllerMapping>
+</Group>
+<DSIInitSequence>
+ 39 F0 55 AA 52 08 00
+ 15 6F 29
+ 15 D5 0D
+ 15 6F 09
+ 39 D5 02 80 81 81 81 81 81 81 81 83 90 80 01
+ 15 6F 19
+ 39 D5 00 40 55 CC 5A A5 69 96 5C 10 0E 00 0C
+ 15 6F 4D
+ 15 D5 01
+ 39 F0 55 AA 52 08 00
+ 15 6F 70
+ 15 B2 02
+ 15 6F 53
+ 15 D5 17
+ 39 F0 55 AA 52 08 03
+ 15 6F 09
+ 39 DE 30 14 25 10 34 25
+ 15 6F 10
+ 15 B6 15
+ 39 F0 55 AA 52 08 01
+ 15 6F 81
+ 15 C2 C2
+ 15 6F 02
+ 15 C7 45
+ 39 2A 00 00 04 C3
+ 39 2B 00 00 0A 5F
+ 39 90 03 43
+ 39 91 AB F0 00 10 C1 00 01 CB 00 73 00 33 06 67 1F B0 11 40
+ 39 F0 55 AA 52 08 07
+ 39 B0 84 44 00 00 40
+ 15 26 00
+ 39 2F 30 05 30
+ 15 35 00
+ 15 6F 04
+ 15 35 00
+ 15 6F 14
+ 39 35 6A 77 F8
+ 15 6F 17
+ 39 35 6A 77 F8
+ 15 6F 1A
+ 39 35 6A 77 F8
+ 15 6F 1D
+ 39 35 6A 77 F8
+ 15 6F 02
+ 15 35 18
+ 15 6F 0C
+ 15 35 00
+ 39 44 0A 60
+ 15 6F 26
+ 39 44 00 78
+ 15 6F 28
+ 39 44 00 78
+ 15 6F 42
+ 39 44 00 78
+ 15 6F 64
+ 39 44 00 78
+ 15 6F 8A
+ 15 44 19
+ 15 6F 2A
+ 15 44 1A
+ 15 18 00
+ 15 8C 02
+ 39 8D 00 20 00
+ 39 F0 55 AA 52 08 00
+ 15 6F DD
+ 15 BA 80
+ 15 6F 35
+ 15 B1 10
+ 15 6F 04
+ 15 BA 00
+ 15 6F E2
+ 15 BA 08
+ 39 FF AA 55 A5 81
+ 15 6F 00
+ 15 FB 10
+ 39 8C 02 00 10
+ 15 6F 06
+ 15 6D 08
+ 15 53 20
+ 39 51 00 00
+ 15 6F 04
+ 39 51 00 00
+ 15 6D 00
+ 39 FF AA 55 A5 84
+ 15 6F 21
+ 15 F8 7A
+ 39 F0 55 AA 52 08 03
+ 15 6F 06
+ 15 BA 00
+ 15 C6 87
+ 15 6F 2A
+ 15 C6 40
+ 39 F0 55 AA 52 08 05
+ 15 B0 9F
+ 39 3B 00 24 00 74
+ 15 6F 04
+ 39 3B 00 24 04 1C
+ 15 6F 08
+ 39 3B 00 24 00 74
+ 15 6F 10
+ 39 3B 00 24 00 74
+ 15 71 01
+ 39 F0 55 AA 52 08 00
+ 15 6F 01
+ 15 BE 45
+ 39 F0 55 AA 52 08 01
+ 15 6F 03
+ 15 C7 47
+ 39 F0 55 AA 52 08 03
+ 15 6F 2A
+ 39 C6 40 20
+ 15 6F 33
+ 39 C6 00 20 00 20 00 20 00 20 00 20 00 20
+ 39 F0 55 AA 52 08 00
+ 15 6F 05
+ 15 BE 00
+ 15 6F 2D
+ 39 44 00 1A 00 1A 1A 0A F8
+ 15 6F 3B
+ 39 44 00 1A 00 1A 1A 0A F8
+ 15 6F 2B
+ 39 44 0A F8
+ 15 6F 6B
+ 15 44 01
+ 39 44 0A 60
+ 39 F0 55 AA 52 08 00
+ 15 6F 0E
+ 15 C0 00
+ 15 6F DE
+ 15 BA 00
+ 15 6F 04
+ 15 35 01
+ 15 6F 14
+ 15 35 6A
+ 15 6D 0B
+ 39 F0 55 AA 52 08 08
+ 39 E1 0E 1C 16 16 16 16 19 19 30 22 1B 17 1A 5C
+ 15 6F 0E
+ 39 E1 08 0F 10 14 14 14 14 14 14 26 28 2A 2C 2D
+ 15 6F 1C
+ 39 E1 04 08 08 08 08 08 08 09 09 0E 16 1C 1C 25
+ 15 6F 2A
+ 39 E1 04 08 08 08 08 09 09 09 09 12 16 1A 1C 25
+ 15 6F 38
+ 39 E1 01 03 04 04 04 04 04 08 0F 15 17 1D 1C 26
+ 39 E2 0B 16 18 18 18 18 1A 1A 1A 27 1A 18 1D 37
+ 15 6F 0E
+ 39 E2 09 12 16 16 16 16 16 16 1A 20 23 26 29 2B
+ 15 6F 1C
+ 39 E2 00 01 0A 0C 0C 0C 0C 12 0E 0D 11 12 20 29
+ 15 6F 2A
+ 39 E2 03 07 0A 0C 0C 0C 0C 0C 09 0E 12 16 21 2B
+ 15 6F 38
+ 39 E2 02 04 05 05 05 05 05 08 09 0E 12 18 21 2C
+ 39 E3 00 00 01 01 01 01 00 00 00 00 00 00 00 00
+ 15 6F 0E
+ 39 E3 00 01 01 01 01 01 01 01 01 02 02 10 00 00
+ 15 6F 1C
+ 39 E3 00 01 01 01 01 01 01 08 00 00 00 00 00 00
+ 15 6F 2A
+ 39 E3 00 00 00 05 05 05 05 05 05 04 00 00 00 00
+ 15 6F 38
+ 39 E3 00 00 01 01 02 07 08 08 07 0C 12 16 1A 22
+ 15 68 00
+ 39 A9 10 2F 00 02 30 05 30 29 BD 00 00 05 10 A2 00 08 05 00 00 01 29 BD 00 00 04
+ 39 F0 55 AA 52 08 00
+ 15 6F B8
+ 39 BA 10 10 00 00 00 01 20 21
+ 15 6F C0
+ 39 BA 10 10 00 00 00 01 20 21
+ 15 6F 5A
+ 39 D1 10 10 00 00 00 01 20 21
+ 15 6F 31
+ 15 C0 00
+ 39 5A 00 00
+ 39 F0 55 AA 52 08 01
+ 15 6F 19
+ 39 BA 03 03 03 03 03
+ 15 6F 3B
+ 39 BA 0C 0C 0C 0C 0C
+ 39 F0 55 AA 52 08 01
+ 39 C3 DD 11 02 5D E3 00 11 00 5D E3 00 3F 40 FD 3F 34 DB 3F 40 FD 3F 34 DB 3F 40 FD 3F 34 DB 3F 40 FD 3F 34 DB 3F 4A E1 3F 30 A0 00 00 01 00 00 01 22 C0 AA 02 AA 02 00
+ 39 EA D1 02 3C 00 04 08 80 01 72 01 72 D1 02 3C 00 07 08 80 01 AC 01 AC 00 00 00 00 01 72 01 AC 00 0C 00 00 40
+ 05 11
+ FF 78
+ 05 29
+ 39 F0 55 AA 52 08 00
+ 15 6F 05
+ 15 BE 08
+</DSIInitSequence>
+<EsyncPostOnCmd>
+ 39 F0 55 AA 52 08 03
+ 39 6F 06
+ 39 BA 01
+</EsyncPostOnCmd>
+<DSITermSequence>
+ 05 28
+ FF 14
+ 05 10
+ FF 64
+</DSITermSequence>
+<PanelBuildIDAddr>0xDB</PanelBuildIDAddr>
+<PanelBuildIDReadBack>40 81 C0 C1</PanelBuildIDReadBack>
+<PanelBuildIDRemap>10 20 21 AA</PanelBuildIDRemap>
+<DisplayResetGpio>98</DisplayResetGpio>
+<DisplayTEGpio>86</DisplayTEGpio>
+<DisplayTEFuncSel>1</DisplayTEFuncSel>
+<DisplayVDDDGpio>90</DisplayVDDDGpio>
+<DisplayOtherGpio1>171</DisplayOtherGpio1>
+
+<!-- SQC(hex): type-high/low-delay(ms) -->
+<!-- type: 0-invalid 1-te 2-reset 3-VDDI
+           4-VDDD 5-VCI 6-OtherGpio1 7-OtherGpio2 -->
+<PowerOnSequence>
+ 1 1 0
+ 3 1 0
+ 5 1 0
+ 6 1 0
+</PowerOnSequence>
+
+<PowerOffSequence>
+ 2 0 0
+ 1 0 0
+ 4 0 0
+</PowerOffSequence>
+
+<Group id='Backlight Configuration'>
+ <BacklightType>3</BacklightType>
+ <BacklightBitWidth>12</BacklightBitWidth>
+ <BacklightDefault90NitDbv>916</BacklightDefault90NitDbv>
+ <BacklightDefault>15</BacklightDefault>
+ <BacklightSetAfterRenderLogo>True</BacklightSetAfterRenderLogo>
+ <LowBatteryClearScreen>True</LowBatteryClearScreen>
+ <DisplayResetInfo>5 1000 1000 10000 0</DisplayResetInfo>
+ <TLMMGPIODefaultHigh>0x58</TLMMGPIODefaultHigh>
+</Group>

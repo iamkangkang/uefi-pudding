@@ -1,0 +1,1 @@
+SOURCE: live device tree of the Xiaomi 17 (pudding), /sys/firmware/fdt, model "Qualcomm Technologies, Inc. Pudding based on SM8850"
