@@ -36,8 +36,12 @@ gMemoryDescriptor[] = {
   {"Global_SYNC",        0xD7A00000, 0x00200000, AddMem, MEM_RES, UNCACHEABLE, Reserv, UNCACHED_UNBUFFERED_XN},
   // HakiOS: where the boot shim puts the "XNUP" payload. RAM per /proc/iomem (0xE0530000-0xFC1FFFFF) and free in the device tree (between
   // tz_merged_region and trust_ui_vm_region), reserved here so that nothing in UEFI allocates over it.
-  {"XNU Payload",        0xE0600000, 0x04000000, AddMem, SYS_MEM, SYS_MEM_CAP, Reserv, WRITE_BACK_XN},
+  {"XNU Payload",        0xE0600000, 0x0A000000, AddMem, SYS_MEM, SYS_MEM_CAP, Reserv, WRITE_BACK_XN},
   {"Display_Reserved",   0xFC800000, 0x02B00000, AddMem, MEM_RES, SYS_MEM_CAP, Reserv, WRITE_THROUGH_XN},
+  // The 16 GiB DDR bank is at 0x8C0000000 (Android /proc/iomem); expose the 5 GiB
+  // window at 0x8C0000000..0xA00000000 as conventional memory so UniXNU DarwinBoot
+  // can allocate its owned kernel window there (board.toml dram_size).
+  {"DDR_Window",         0x8C0000000, 0x140000000, AddMem, SYS_MEM, SYS_MEM_CAP, Conv, WRITE_BACK_XN},
 
   // Other Memory Regions
   {"IMEM_Cookie_Base",   0x14680000, 0x00001000, AddDev, MMAP_IO, INITIALIZED, Conv,   NS_DEVICE},
